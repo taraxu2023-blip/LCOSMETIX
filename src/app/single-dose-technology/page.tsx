@@ -3,6 +3,7 @@ import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import Footer from "../../components/Footer";
 import ProjectForm from "../../components/ProjectForm";
 import ConceptLibrary from "../../components/ConceptLibrary";
+import SecondaryPackaging from "../../components/SecondaryPackaging";
 import { productInnovationsCopy } from "../../data/innovations";
 import { getProductById, productHref } from "../../data/products";
 import { pageSeo } from "../../data/seo";
@@ -10,6 +11,7 @@ import { technologyCompatibilityCopy } from "../../data/technology";
 import { pageMetadata } from "../../lib/seo";
 import "./single-dose-technology.css";
 import "../concepts.css";
+import "../secondary-packaging.css";
 
 export const metadata = pageMetadata(pageSeo.productInnovations, "/single-dose-technology");
 
@@ -28,7 +30,7 @@ export default function SingleDoseTechnology() {
         <div className="single-dose-actions"><a className="pill dark-pill" href="#inquiry">Request Samples <ArrowUpRight size="1.1875rem" /></a><a className="text-link" href={productHref(product)}>Explore BOBII BALL <ArrowUpRight size="1.125rem" /></a></div>
         <nav className="single-dose-section-nav" aria-label="Single-dose technology topics">
           <a href="#product-concepts">Product concepts</a><a href="/oem-odm#services">Development support</a><a href="/oem-odm#approach">Project steps</a>
-          <a href={`${productHref(product)}#five-layer-structure`}>Five-Layer Structure</a><a href="#formula-compatibility">Formula Compatibility</a><a href={`${productHref(product)}#patents`}>Patents</a><a href="#inquiry">Request Samples</a>
+          <a href={`${productHref(product)}#five-layer-structure`}>Five-Layer Structure</a><a href="#formula-compatibility">Formula Compatibility</a><a href="#secondary-packaging">Secondary Packaging</a><a href={`${productHref(product)}#patents`}>Patents</a><a href="#inquiry">Request Samples</a>
         </nav>
       </section>
 
@@ -42,6 +44,8 @@ export default function SingleDoseTechnology() {
         <p className="fine-print">{technologyCompatibilityCopy.note}</p>
         <a className="text-link" href="#inquiry">Discuss your formula <ArrowUpRight size="1.125rem" /></a>
       </section>
+
+      <SecondaryPackaging />
 
       <section className="inner-container single-dose-project-links" aria-label="Explore products and development services">
         <p>Continue with a product concept or discuss the development support your project needs.</p>

@@ -1,0 +1,27 @@
+import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
+import { secondaryPackaging } from "../data/secondary-packaging";
+
+export default function SecondaryPackaging() {
+  return <section className="inner-container secondary-packaging" id="secondary-packaging" aria-labelledby="secondary-packaging-heading">
+    <header className="packaging-heading">
+      <div><p className="eyebrow">SECONDARY PACKAGING / FIVE DIRECTIONS</p><h2 id="secondary-packaging-heading">Beyond the capsule.<br /><span>Designed for your brand.</span></h2></div>
+      <p>How your capsules are presented shapes the experience. Explore five outer-packaging formats, each with a different role in retail, sampling or everyday use.</p>
+    </header>
+    <div className="packaging-grid">{secondaryPackaging.map((format, index) => <article className="packaging-card" key={format.id} aria-labelledby={`packaging-${format.id}`}>
+      <figure className={`packaging-image packaging-image--${format.id}`}><img
+        src={`/assets/secondary-packaging/${format.id}.webp`}
+        srcSet={`/assets/secondary-packaging/${format.id}-small.webp ${format.smallWidth}w, /assets/secondary-packaging/${format.id}.webp ${format.width}w`}
+        sizes="(max-width: 760px) 92vw, 46vw" alt={format.alt} width={format.width} height={format.height} loading="lazy" decoding="async"
+      /></figure>
+      <div className="packaging-copy">
+        <p className="packaging-index">{String(index + 1).padStart(2, "0")} / 05</p>
+        <h3 id={`packaging-${format.id}`}>{format.title}</h3>
+        <p className="packaging-use">{format.use}</p>
+        <p className="packaging-description">{format.description}</p>
+        <ul>{format.advantages.map((advantage) => <li key={advantage}>{advantage}</li>)}</ul>
+        <p className="packaging-best-for"><span>Ideal for</span>{format.bestFor}</p>
+      </div>
+    </article>)}</div>
+    <div className="packaging-project"><p>Start with your capsule selection, sales channel and brand identity. We can discuss the outer format, layout and finish around your project.</p><a className="text-link" href="#inquiry">Discuss your packaging <ArrowUpRight size="1.125rem" /></a></div>
+  </section>;
+}
