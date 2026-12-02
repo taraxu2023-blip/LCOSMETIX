@@ -4,6 +4,11 @@
 .benefit-story { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 5rem; padding-block: 3.5rem; border-top: 1px solid var(--line); }
 .benefit-story:last-child { padding-bottom: 0; }
 .benefit-story--reversed .benefit-media { order: 2; }
+.benefit-story--freshness { position: relative; row-gap: 1.75rem; }
+.benefit-structure-anchor { position: absolute; inset: 0 auto auto 0; }
+.benefit-layer-details { grid-column: 1 / -1; order: 3; min-width: 0; }
+.benefit-layer-details .layer-list { margin: 0; }
+.benefit-layer-details h4 { font-weight: 400; margin-block: .75rem; font-size: 1.625rem; letter-spacing: -.04em; }
 .benefit-media { display: grid; place-items: center; min-width: 0; margin: 0; aspect-ratio: 4 / 3; }
 .benefit-media img { display: block; width: 100%; height: 100%; max-height: 30rem; object-fit: contain; }
 .benefit-media--formulas { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; padding-block: 1.5rem; }
@@ -30,6 +35,7 @@
   .product-benefits-heading h2 { font-size: 2.75rem; }
   .benefit-story { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-block: 2.5rem; }
   .benefit-story--reversed .benefit-media { order: 0; }
+  .benefit-layer-details h4 { margin-top: 0; }
   .benefit-media { width: 100%; }
   .benefit-media img { max-height: 24rem; }
   .benefit-media--travel { width: min(100%, 20rem); }
