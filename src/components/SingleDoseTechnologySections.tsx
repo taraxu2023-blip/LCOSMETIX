@@ -1,9 +1,9 @@
 import type { Product } from "../data/products";
 import { technologyPrinciples, technologyStructureCopy } from "../data/technology";
 
-export default function SingleDoseTechnologySections({ product, showPrinciples = true }: { product: Pick<Product, "layers" | "media">; showPrinciples?: boolean }) {
+export default function SingleDoseTechnologySections({ product, showPrinciples = true, embedded = false }: { product: Pick<Product, "layers" | "media">; showPrinciples?: boolean; embedded?: boolean }) {
   return <>
-    <section className="inner-container layer-section technology-structure" id="five-layer-structure" aria-labelledby="technology-layers-heading">
+    <section className={`${embedded ? "" : "inner-container "}layer-section technology-structure`} id="five-layer-structure" aria-labelledby="technology-layers-heading">
       <div className="inner-split">
         <div><p className="eyebrow">{technologyStructureCopy.eyebrow}</p><h2 id="technology-layers-heading">{technologyStructureCopy.headline.line1}<br /><span>{technologyStructureCopy.headline.line2}</span></h2><p>{technologyStructureCopy.introduction}</p></div>
         <img src={product.media.structure} alt={technologyStructureCopy.imageAlt} width="1834" height="1601" loading="lazy" />
