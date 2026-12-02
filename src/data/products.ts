@@ -61,8 +61,7 @@ export const products: Product[] = [{
       description: "Develop distinctive shapes, colors and finishes around your brand. Sculpted silhouettes, decorative printing and a coordinated family of formats turn the container into a recognizable part of your product identity.",
       details: ["Distinctive shapes", "Surface finishes & graphics", "A shared brand identity"],
       media: { layout: "custom", images: [
-        { src: "/assets/benefits/custom-shapes.webp", alt: "Pink custom container concepts including round, heart and star shapes", width: 1000, height: 765 },
-        { src: "/assets/benefits/custom-decoration.webp", alt: "BOBII BALL decoration concepts with printed brand graphics", width: 1000, height: 407 },
+        { src: "/assets/benefits/custom-shapes-16-20261202.webp", alt: "Sixteen single-dose container concepts in a four-by-four grid, showing eight shapes in opaque and translucent color pairs", width: 1254, height: 1254 },
       ] },
     },
     {
