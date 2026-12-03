@@ -20,6 +20,13 @@ export default function SecondaryPackaging() {
         <p className="packaging-description">{format.description}</p>
         <ul>{format.advantages.map((advantage) => <li key={advantage}>{advantage}</li>)}</ul>
         <p className="packaging-best-for"><span>Ideal for</span>{format.bestFor}</p>
+        {"layout" in format && <div className="packaging-layout" aria-labelledby={`packaging-layout-${format.id}`}>
+          <h4 id={`packaging-layout-${format.id}`}>Layout explained</h4>
+          <dl>{format.layout.map((part, partIndex) => <div key={part.title}>
+            <dt><span className="packaging-layout-number" aria-hidden="true">{String(partIndex + 1).padStart(2, "0")}</span><span>{part.title}<small>{part.position}</small></span></dt>
+            <dd>{part.description}</dd>
+          </div>)}</dl>
+        </div>}
       </div>
     </article>)}</div>
     <div className="packaging-project"><p>Start with your capsule selection, sales channel and brand identity. We can discuss the outer format, layout and finish around your project.</p><a className="text-link" href="#inquiry">Discuss your packaging <ArrowUpRight size="1.125rem" /></a></div>
