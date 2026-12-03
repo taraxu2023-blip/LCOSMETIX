@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import { oemCapabilityRoles, oemCollaboration, oemMedia, oemQualityChecks } from "../data/oem-solutions";
+import { oemCapabilityRoles, oemCollaboration, oemGmp, oemMedia, oemQualityChecks } from "../data/oem-solutions";
 
 function ProductionPhoto({ photo }: { photo: typeof oemMedia[keyof typeof oemMedia] }) {
   return <figure className="oem-production-photo">
@@ -22,7 +22,12 @@ export default function OemCapabilities() {
 
     <section className="inner-container oem-section" id="manufacturing" aria-labelledby="oem-manufacturing-heading">
       <p className="eyebrow">MANUFACTURING / SINGLE-DOSE EXPERTISE</p>
-      <div className="inner-split oem-section-lead"><h2 id="oem-manufacturing-heading">Beyond the concept.<br /><span>Into production.</span></h2><div><p>BOBII BALL development connects packaging design, formulation innovation and automated filling. The container, formula and production process are developed as one connected system.</p><p>Our directly operated Guangzhou capabilities work with independent manufacturing partners in Nanjing and Singapore to define the right production route for each project.</p></div></div>
+      <div className="inner-split oem-section-lead"><h2 id="oem-manufacturing-heading">Beyond the concept.<br /><span>Into production.</span></h2><div><p>BOBII BALL development connects packaging design, formulation innovation and automated filling. The container, formula and production process are developed as one connected system.</p><p>Our directly operated Guangzhou capabilities work with independent manufacturing partners in Nanjing and Singapore to define the right production route for each project.</p>
+        <aside className="oem-gmp" aria-labelledby="oem-gmp-heading">
+          <img src={oemGmp.image.src} width={oemGmp.image.width} height={oemGmp.image.height} alt={oemGmp.image.alt} loading="lazy" decoding="async" />
+          <div><h3 id="oem-gmp-heading">{oemGmp.title}</h3><p className="oem-gmp-subtitle">{oemGmp.subtitle}</p><p>{oemGmp.description}</p><p>{oemGmp.explanation}</p><ul>{oemGmp.topics.map((topic) => <li key={topic}>{topic}</li>)}</ul></div>
+        </aside>
+      </div></div>
       <div className="oem-factory-images"><ProductionPhoto photo={oemMedia.factory} /><ProductionPhoto photo={oemMedia.production} /></div>
       <div className="oem-capability-roles">{oemCapabilityRoles.map((role) => <article key={role.title}><p className="eyebrow">{role.location}</p><h3>{role.title}</h3><p>{role.description}</p></article>)}</div>
     </section>

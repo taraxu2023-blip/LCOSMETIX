@@ -28,6 +28,17 @@ export const oemQualityChecks = [
   { title: "Specifications & handover", description: "Confirm materials, specifications, quality criteria and production responsibilities before moving into manufacturing." },
 ] as const;
 
+// Standard explanation: https://www.iso.org/standard/36437.html
+// User-supplied graphic; no certificate number, issuer or facility scope was provided.
+export const oemGmp = {
+  title: "ISO 22716",
+  subtitle: "Cosmetic Good Manufacturing Practices",
+  description: "ISO 22716 sets out Good Manufacturing Practices (GMP) for cosmetics, with guidance on manufacturing, quality control, storage and shipment.",
+  explanation: "The guidelines focus on product quality throughout the manufacturing workflow, providing a common reference for quality planning and process coordination.",
+  topics: ["Production processes", "Quality controls", "Storage & shipment"],
+  image: { src: "/assets/iso-22716.webp", width: 640, height: 618, alt: "ISO 22716 cosmetic GMP graphic supplied by L COSMETIX" },
+} as const;
+
 export const oemMedia = {
   factory: { src: "/assets/bobii-manufacturing-base.webp", srcSet: "/assets/bobii-manufacturing-base-mobile.webp 640w, /assets/bobii-manufacturing-base.webp 1280w", width: 1280, height: 1790, alt: "Exterior of the Ruilai BOBII BALL manufacturing base", caption: "Ruilai · BOBII BALL manufacturing base" },
   production: { src: "/assets/bobii-production.webp", srcSet: "/assets/bobii-production-mobile.webp 640w, /assets/bobii-production.webp 1124w", width: 1124, height: 1404, alt: "Rows of BOBII BALL single-dose capsules on a production line", caption: "BOBII BALL · Single-dose capsule production" },
