@@ -25,7 +25,7 @@
 .oem-collaboration-grid ul { padding: 0; margin: 0.75rem 0 1.75rem; list-style: none; width: 100%; color: #73736a; font-size: 0.75rem; }
 .oem-collaboration-grid li { padding-block: 0.625rem; border-bottom: 1px solid var(--line); }
 .oem-collaboration-grid .text-link { margin-top: auto; font-size: 0.875rem; }
-.oem-factory-images { display: grid; grid-template-columns: .95fr 1.05fr; gap: 1.875rem; align-items: start; }
+.oem-factory-images { display: grid; grid-template-columns: .715fr 1.5fr; gap: 1.875rem; align-items: start; }
 .oem-gmp { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.5rem; align-items: start; border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1.75rem; }
 .oem-gmp > img { display: block; width: 100%; height: auto; object-fit: contain; }
 .oem-gmp h3 { margin: 0 0 .5rem; font-size: 1.625rem; font-weight: 400; line-height: 1.15; letter-spacing: -.035em; }

@@ -41,6 +41,6 @@ export const oemGmp = {
 
 export const oemMedia = {
   factory: { src: "/assets/bobii-manufacturing-base.webp", srcSet: "/assets/bobii-manufacturing-base-mobile.webp 640w, /assets/bobii-manufacturing-base.webp 1280w", width: 1280, height: 1790, alt: "Exterior of the Ruilai BOBII BALL manufacturing base", caption: "Ruilai · BOBII BALL manufacturing base" },
-  production: { src: "/assets/bobii-production.webp", srcSet: "/assets/bobii-production-mobile.webp 640w, /assets/bobii-production.webp 1124w", width: 1124, height: 1404, alt: "Rows of BOBII BALL single-dose capsules on a production line", caption: "BOBII BALL · Single-dose capsule production" },
+  production: { src: "/assets/oem-factory-exterior.webp", srcSet: "/assets/oem-factory-exterior-mobile.webp 700w, /assets/oem-factory-exterior.webp 1600w", width: 1600, height: 1067, alt: "OEM manufacturing facility exterior with BOBII BALL signage", caption: "BOBII BALL · OEM manufacturing facility" },
   team: { src: "/assets/bobii-production-team.webp", srcSet: "/assets/bobii-production-team-mobile.webp 700w, /assets/bobii-production-team.webp 1400w", width: 1400, height: 1050, alt: "Production team beside equipment processing colored BOBII BALL capsules", caption: "Production team and equipment on the manufacturing floor" },
 } as const;
