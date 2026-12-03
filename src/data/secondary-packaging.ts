@@ -33,6 +33,19 @@ export const secondaryPackaging = [
     ],
   },
   {
+    id: "boxed-blister", title: "Boxed blister set", use: "For a considered unboxing and individual selection",
+    description: "Pair a presentation box with neatly arranged blister sheets. Each capsule sits in its own cavity beneath a printed lid, giving the brand space to identify each unit. The white textured lid and coordinated purple interior turn a multi-dose collection into a cohesive gift or discovery set.",
+    advantages: ["Individual capsule presentation", "Product details on each lid", "Coordinated gift-box finish"],
+    bestFor: "Premium discovery sets, day-and-night collections, gifting and product launches.",
+    alt: "White textured presentation boxes with a purple interior, printed blister sheets and an opened individual cavity holding a purple capsule", width: 1400, height: 875, smallWidth: 700,
+    source: "次抛包装款式31.jpg",
+    layout: [
+      { title: "Presentation box", position: "White lid and purple base", description: "The textured lid, central brand label and matching interior create a consistent identity from the closed pack to the opened set." },
+      { title: "Blister sheet", position: "Inside the box and in the foreground", description: "Rows of separate cavities give each capsule a defined position and make the selection easy to view and count. Printed lids can distinguish product variants." },
+      { title: "Individual opening", position: "Opened cavity at the lower front", description: "The example shows one lid removed to reveal a single capsule, illustrating how the selected unit can be accessed while neighbouring units remain covered." },
+    ],
+  },
+  {
     id: "folding-sample-card", title: "Folding sample card", use: "For product discovery with a story",
     description: "Pair a few trial capsules with a printed brand message. A folded card provides space for imagery and instructions, while capsule cut-outs bring the product directly into the presentation.",
     advantages: ["Small trial selection", "Space for a product story", "Folded display structure"],

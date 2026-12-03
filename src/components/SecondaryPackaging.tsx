@@ -4,17 +4,17 @@ import { secondaryPackaging } from "../data/secondary-packaging";
 export default function SecondaryPackaging() {
   return <section className="inner-container secondary-packaging" id="secondary-packaging" aria-labelledby="secondary-packaging-heading">
     <header className="packaging-heading">
-      <div><p className="eyebrow">SECONDARY PACKAGING / FIVE DIRECTIONS</p><h2 id="secondary-packaging-heading">Beyond the capsule.<br /><span>Designed for your brand.</span></h2></div>
-      <p>How your capsules are presented shapes the experience. Explore five outer-packaging formats, each with a different role in retail, sampling or everyday use.</p>
+      <div><p className="eyebrow">SECONDARY PACKAGING / {secondaryPackaging.length} DIRECTIONS</p><h2 id="secondary-packaging-heading">Beyond the capsule.<br /><span>Designed for your brand.</span></h2></div>
+      <p>How your capsules are presented shapes the experience. Explore {secondaryPackaging.length} outer-packaging formats, each with a different role in retail, sampling or everyday use.</p>
     </header>
-    <div className="packaging-grid">{secondaryPackaging.map((format, index) => <article className="packaging-card" key={format.id} aria-labelledby={`packaging-${format.id}`}>
+    <div className="packaging-grid">{secondaryPackaging.map((format, index) => <article className={`packaging-card packaging-card--${format.id}`} key={format.id} aria-labelledby={`packaging-${format.id}`}>
       <figure className={`packaging-image packaging-image--${format.id}`}><img
         src={`/assets/secondary-packaging/${format.id}.webp`}
         srcSet={`/assets/secondary-packaging/${format.id}-small.webp ${format.smallWidth}w, /assets/secondary-packaging/${format.id}.webp ${format.width}w`}
         sizes="(max-width: 760px) 92vw, 46vw" alt={format.alt} width={format.width} height={format.height} loading="lazy" decoding="async"
       /></figure>
       <div className="packaging-copy">
-        <p className="packaging-index">{String(index + 1).padStart(2, "0")} / 05</p>
+        <p className="packaging-index">{String(index + 1).padStart(2, "0")} / {String(secondaryPackaging.length).padStart(2, "0")}</p>
         <h3 id={`packaging-${format.id}`}>{format.title}</h3>
         <p className="packaging-use">{format.use}</p>
         <p className="packaging-description">{format.description}</p>
