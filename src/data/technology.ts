@@ -40,6 +40,10 @@ export const technologyCompatibilityMedia = {
     src: "/assets/formulas/makeup-sun-care.jpg",
     alt: "Tinted foundation and sunscreen texture swatch",
   },
+  "Fragrance & perfumes": {
+    src: "/assets/formulas/fragrance-perfume.jpg",
+    alt: "Golden fragrance and perfume oil texture swatch",
+  },
 } as const;
 
 export const technologyPatentCopy = {

@@ -104,6 +104,7 @@ export const products: Product[] = [{
     { name: "Serums & oils", description: "Single-dose formats for fluid skincare and oil-based formula development." },
     { name: "Creams & lotions", description: "Explore a compact format for creams, lotions and richer skincare textures." },
     { name: "Makeup & sun care", description: "Discuss foundation and sunscreen projects with our development team." },
+    { name: "Fragrance & perfumes", description: "Explore single-dose formats for both alcohol-based and alcohol-free fragrances, including perfume oils." },
   ],
   specifications: { capacityMl: null, dimensionsMm: null, moq: null, leadTimeDays: null, model: null },
   media: {
