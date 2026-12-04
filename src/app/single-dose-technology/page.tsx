@@ -42,7 +42,7 @@ export default function SingleDoseTechnology() {
         <p className="technology-section-intro">{technologyCompatibilityCopy.introduction}</p>
         <div className="application-grid">{product.applications.map((application) => <article key={application.name}><h3>{application.name}</h3><p>{application.description}</p></article>)}</div>
         <p className="fine-print">{technologyCompatibilityCopy.note}</p>
-        <a className="text-link" href="#inquiry">Discuss your formula <ArrowUpRight size="1.125rem" /></a>
+        <a className="text-link" href="/single-dose-technology">Product Innovations <ArrowUpRight size="1.125rem" /></a>
       </section>
 
       <SecondaryPackaging />
