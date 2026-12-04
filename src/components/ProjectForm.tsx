@@ -87,7 +87,8 @@ export default function ProjectForm({ productId }: { productId?: string }) {
           </div>
           <div className="form-pair">
             <label>Product *<select name="productId" required value={selectedProductId} onChange={(event) => { setSelectedProductId(event.target.value); setSelectedConceptId(""); }}>
-              {availableProducts.map((product) => <option key={product.id} value={product.id}>{product.name}</option>)}
+              {availableProducts.map((product) => <option key={product.id} value={product.id}>Product</option>)}
+              <option value="other-product">Other Product</option>
             </select></label>
             <label>Your WhatsApp (optional)<input type="tel" name="whatsapp" autoComplete="tel" placeholder="Include country code" maxLength={60} /></label>
           </div>

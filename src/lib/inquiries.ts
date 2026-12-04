@@ -4,6 +4,7 @@ import { getProductById } from "../data/products.ts";
 import { getConceptById } from "../data/concepts.ts";
 
 export const inquiryInterests = ["Samples", "Private label", "Custom development"] as const;
+const otherProduct = { id: "other-product", name: "Other Product", slug: "other-product" } as const;
 export type Inquiry = {
   name: string; email: string; company: string; country: string; whatsapp: string;
   interest: string; productId: string; productRequirement: string; message: string;
@@ -29,7 +30,7 @@ export function validateInquiry(input: unknown): Inquiry {
   };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inquiry.email)) throw new Error("Please enter a valid email address.");
   if (!inquiryInterests.some((value) => value === inquiry.interest)) throw new Error("Please choose an inquiry type.");
-  if (!getProductById(inquiry.productId)) throw new Error("Please choose an available product.");
+  if (!getProductById(inquiry.productId) && inquiry.productId !== otherProduct.id) throw new Error("Please choose an available product.");
   if (inquiry.conceptId) {
     const concept = getConceptById(inquiry.conceptId);
     if (!concept || concept.containerProductId !== inquiry.productId) throw new Error("Please choose an available concept for this product.");
@@ -39,13 +40,14 @@ export function validateInquiry(input: unknown): Inquiry {
 
 export async function saveInquiry(inquiry: Inquiry, storageDirectory?: string) {
   const product = getProductById(inquiry.productId);
-  if (!product) throw new Error("Product is unavailable.");
+  const selectedProduct = product ? { id: product.id, name: product.name, slug: product.slug } : inquiry.productId === otherProduct.id ? otherProduct : null;
+  if (!selectedProduct) throw new Error("Product is unavailable.");
   const concept = inquiry.conceptId ? getConceptById(inquiry.conceptId) : null;
-  if (inquiry.conceptId && (!concept || concept.containerProductId !== product.id)) throw new Error("Product concept is unavailable.");
+  if (inquiry.conceptId && (!concept || concept.containerProductId !== selectedProduct.id)) throw new Error("Product concept is unavailable.");
   const reference = randomUUID();
   const record = {
     reference, createdAt: new Date().toISOString(), ...inquiry,
-    product: { id: product.id, name: product.name, slug: product.slug },
+    product: selectedProduct,
     concept: concept ? { id: concept.id, name: concept.name, developmentStage: concept.developmentStage, productNames: concept.productNames } : null,
   };
   await persistInquiryRecord(reference, JSON.stringify(record, null, 2) + "\n", { directory: storageDirectory });
