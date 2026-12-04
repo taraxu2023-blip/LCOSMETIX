@@ -32,7 +32,7 @@ export const products: Product[] = [{
   status: "published",
   name: "BOBII BALL Single-Dose Container",
   brand: "BOBII BALL",
-  category: "Single-dose cosmetic containers",
+  category: "Single-dose cosmetic products",
   summary: "Explore the BOBII BALL single-dose format, color concepts and brand-specific product development, with customization options defined for your project.",
   features: [
     // Advantages and illustrations: supplied BOBII BALL presentation, pp. 9–12.
