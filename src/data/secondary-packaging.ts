@@ -38,14 +38,6 @@ export const secondaryPackaging = [
     ],
   },
   {
-    id: "folding-sample-card", title: "Folding sample card", use: "For product discovery with a story",
-    description: "Pair a few trial capsules with a printed brand message. A folded card provides space for imagery and instructions, while capsule cut-outs bring the product directly into the presentation.",
-    advantages: ["Small trial selection", "Space for a product story", "Folded display structure"],
-    bestFor: "Sampling campaigns, launch introductions and product demonstrations.",
-    alt: "Printed folding sample cards with capsule cut-outs and a standing display configuration", width: 1400, height: 990, smallWidth: 700,
-    source: "次抛包装款式14.jpg",
-  },
-  {
     id: "display-jar", title: "Capsule display jar", use: "For a daily ritual with shelf presence",
     description: "Collect individual capsules in a lidded display jar. The visible colors become part of the presentation, while the wide opening makes it convenient to select a capsule for an everyday skincare routine.",
     advantages: ["Visible capsule colors", "Convenient daily selection", "Decorative countertop presence"],
@@ -84,5 +76,13 @@ export const secondaryPackaging = [
     bestFor: "",
     alt: "Five colorful narrow hanging strip packs with capsules arranged vertically", width: 1400, height: 838, smallWidth: 700,
     source: "次抛包装款式12.png",
+  },
+  {
+    id: "folding-sample-card", title: "Folding sample card", use: "For product discovery with a story",
+    description: "Pair a few trial capsules with a printed brand message. A folded card provides space for imagery and instructions, while capsule cut-outs bring the product directly into the presentation.",
+    advantages: ["Small trial selection", "Space for a product story", "Folded display structure"],
+    bestFor: "Sampling campaigns, launch introductions and product demonstrations.",
+    alt: "Printed folding sample cards with capsule cut-outs and a standing display configuration", width: 1400, height: 990, smallWidth: 700,
+    source: "次抛包装款式14.jpg",
   },
 ] as const;
