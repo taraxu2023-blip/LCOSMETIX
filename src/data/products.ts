@@ -65,11 +65,11 @@ export const products: Product[] = [{
       ] },
     },
     {
-      id: "portable-format", title: "Lightweight & portable",
-      description: "A compact, rounded single-dose format for travel pouches, everyday bags and skincare on the go. Lightweight packaging makes it easy to carry a selection of products without full-size bottles.",
-      details: ["Compact rounded format", "Lightweight packaging", "Everyday carry"],
+      id: "portable-format", title: "Clip-on & portable",
+      description: "A clip-on single-dose format designed for travel, everyday bags and on-the-go routines. The carabiner-style holder keeps capsules visible and easy to carry, while each dose stays protected until use.",
+      details: ["Clip-on carry", "Visible capsule selection", "Travel-ready format"],
       media: { layout: "travel", images: [
-        { src: "/assets/benefits/travel-pouch.webp", alt: "Small colorful capsules in a clear pouch attached to an everyday travel bag", width: 866, height: 1100 },
+        { src: "/assets/benefits/portable-carabiner.png", alt: "Pink and turquoise single-dose capsules in clip-on carabiner holders", width: 274, height: 335 },
       ] },
     },
     {
