@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { getPublishedProducts, getProductBySlug, productHref } from "../../../data/products";
-import { productConceptsHref, singleDoseMenu } from "../../../lib/navigation";
+import { singleDoseMenu } from "../../../lib/navigation";
 import { pageMetadata } from "../../../lib/seo";
 import ColorCollection from "../../../components/ColorCollection";
 import ProjectForm from "../../../components/ProjectForm";
@@ -30,7 +30,7 @@ export default async function ProductDetail({ params }: { params: Promise<{ slug
         <p className="eyebrow">{product.category.toUpperCase()}</p>
         <h1>{product.brand}.<br /><span>One dose. More possibility.</span></h1>
         <p className="product-summary">{product.summary}</p>
-        <div className="product-actions"><a className="pill dark-pill" href="#inquiry">Get a Quote <ArrowUpRight size="1.1875rem" /></a><a className="text-link" id="product-concepts" href={productConceptsHref}>Explore formulation concepts <ArrowUpRight size="1.125rem" /></a></div>
+        <div className="product-actions"><a className="pill dark-pill" href="#inquiry">Get a Quote <ArrowUpRight size="1.1875rem" /></a><span className="text-link" id="product-concepts">Explore formulation concepts <ArrowUpRight size="1.125rem" /></span></div>
         <ColorCollection product={product} headingLevel={2} />
       </section>
       <ProductBenefits features={product.features} freshnessLayers={product.id === "bobii-ball" ? product.layers : undefined} />
