@@ -28,7 +28,7 @@ export default function OemCapabilities() {
           <div><h3 id="oem-gmp-heading">{oemGmp.title}</h3><p className="oem-gmp-subtitle">{oemGmp.subtitle}</p><p>{oemGmp.description}</p><p>{oemGmp.explanation}</p><ul>{oemGmp.topics.map((topic) => <li key={topic}>{topic}</li>)}</ul></div>
         </aside>
       </div></div>
-      <div className="oem-factory-images"><ProductionPhoto photo={oemMedia.factory} /><ProductionPhoto photo={oemMedia.production} /></div>
+      <div className="oem-factory-images"><ProductionPhoto photo={oemMedia.factory} /></div>
       <div className="oem-capability-roles">{oemCapabilityRoles.map((role) => <article key={role.title}><p className="eyebrow">{role.location}</p><h3>{role.title}</h3><p>{role.description}</p></article>)}</div>
     </section>
 
