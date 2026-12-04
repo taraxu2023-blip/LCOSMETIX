@@ -61,4 +61,12 @@ export const secondaryPackaging = [
     alt: "Gold-accented clear display jar filled with individual colorful skincare capsules", width: 1050, height: 1400, smallWidth: 525,
     source: "次抛包装款式25.jpg",
   },
+  {
+    id: "gashapon-machine", title: "Gashapon capsule machine", use: "For interactive product discovery",
+    description: "",
+    advantages: [],
+    bestFor: "",
+    alt: "Pink gashapon machine filled with colourful single-dose capsules", width: 1400, height: 1400, smallWidth: 700,
+    source: "次抛扭蛋机图片.png",
+  },
 ] as const;
