@@ -11,6 +11,12 @@
 .applications-section { padding-block: 4.5rem; border-top: 1px solid var(--line); }
 .application-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; margin-block: 2.125rem 1.375rem; }
 .application-grid article { border-top: 1px solid #1a1a1a; padding-top: 1.5rem; }
+.applications-section .homepage-formula-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.applications-section .homepage-formula-grid article { display: flex; flex-direction: column; gap: 1.25rem; }
+.applications-section .formula-application-media { width: 100%; aspect-ratio: 1.35; margin: 0; overflow: hidden; background: var(--soft); }
+.applications-section .formula-application-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.applications-section .formula-application-copy h3 { margin-bottom: 0.75rem; }
+.applications-section .formula-application-copy p { margin: 0; }
 .application-grid h3, .product-benefits h3 { font-size: 1.875rem; font-weight: 400; letter-spacing: -0.04em; }
 .application-grid p, .product-benefits p { font-size: 0.875rem; line-height: 1.7; color: #73736a; }
 .faq-section { display: grid; grid-template-columns: 1fr 1fr; gap: 4.375rem; padding-block: 5rem; border-top: 1px solid var(--line); }
@@ -79,6 +85,7 @@
 .product-specifications dt { color: #73736a; }
 .product-specifications dd { margin: 0; }
 @media (max-width: 900px) {
+  .applications-section .homepage-formula-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .inner-container { width: calc(100% - 4rem); }
   .inner-split, .inner-contact-callout { gap: 2.1875rem; }
   .faq-section { gap: 2.1875rem; }
@@ -98,6 +105,7 @@
   .company-stats dt { font-size: 0.75rem; }
   .about-factory, .about-markets, .inner-contact-callout, .layer-section, .product-specifications, .applications-section, .faq-section { padding-block: 2.75rem; }
   .application-grid { grid-template-columns: 1fr; gap: 1.125rem; margin-top: 1.625rem; }
+  .applications-section .homepage-formula-grid { grid-template-columns: 1fr; }
   .application-grid h3 { margin-bottom: 0.75rem; }
   .factory-preview img { height: 18.125rem; }
   .company-contact { max-width: 19.375rem; }

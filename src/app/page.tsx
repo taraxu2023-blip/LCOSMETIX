@@ -9,6 +9,7 @@ import ProjectForm from "../components/ProjectForm";
 import ScrollVideo from "../components/ScrollVideo";
 import { getPublishedProducts } from "../data/products";
 import { homepageMedia } from "../data/media";
+import { technologyCompatibilityMedia } from "../data/technology";
 import LatestNews from "../components/LatestNews";
 import Footer from "../components/Footer";
 import "./latest-news.css";
@@ -115,7 +116,10 @@ export default function Home() {
         {product && <section className="applications-section content-width" id="applications" aria-labelledby="applications-heading">
           <p className="eyebrow">ONE FORMAT. MANY POSSIBILITIES.</p>
           <h2 id="applications-heading">Your formula.<br />A new way to experience it.</h2>
-          <div className="application-grid">{product.applications.map((application) => <article key={application.name}><h3>{application.name}</h3><p>{application.description}</p></article>)}</div>
+          <div className="application-grid homepage-formula-grid">{product.applications.map((application) => {
+            const media = technologyCompatibilityMedia[application.name as keyof typeof technologyCompatibilityMedia];
+            return <article key={application.name}><figure className="formula-application-media"><img src={media.src} alt={media.alt} loading="lazy" decoding="async" /></figure><div className="formula-application-copy"><h3>{application.name}</h3><p>{application.description}</p></div></article>;
+          })}</div>
           <a href="/oem-odm#applications" className="text-link">Explore applications <ArrowUpRight size="1.1875rem" /></a>
           <p className="fine-print">Formula compatibility and performance are evaluated for each project.</p>
         </section>}
