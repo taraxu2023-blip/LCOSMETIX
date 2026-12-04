@@ -27,6 +27,21 @@ export const technologyCompatibilityCopy = {
   note: "Final compatibility and performance are confirmed through the evaluation agreed for your formula and container.",
 } as const;
 
+export const technologyCompatibilityMedia = {
+  "Serums & oils": {
+    src: "/assets/formulas/serum-oil.jpg",
+    alt: "Golden serum and facial oil texture swatch",
+  },
+  "Creams & lotions": {
+    src: "/assets/formulas/cream-lotion.jpg",
+    alt: "White cream texture swatch on a beige surface",
+  },
+  "Makeup & sun care": {
+    src: "/assets/formulas/makeup-sun-care.jpg",
+    alt: "Tinted foundation and sunscreen texture swatch",
+  },
+} as const;
+
 export const technologyPatentCopy = {
   introduction: "Ask our team about patent documentation and the scope relevant to your intended market and product.",
   action: "Discuss patent documentation",

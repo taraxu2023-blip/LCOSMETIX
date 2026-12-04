@@ -7,7 +7,7 @@ import SecondaryPackaging from "../../components/SecondaryPackaging";
 import { productInnovationsCopy } from "../../data/innovations";
 import { getProductById, productHref } from "../../data/products";
 import { pageSeo } from "../../data/seo";
-import { technologyCompatibilityCopy } from "../../data/technology";
+import { technologyCompatibilityCopy, technologyCompatibilityMedia } from "../../data/technology";
 import { pageMetadata } from "../../lib/seo";
 import "./single-dose-technology.css";
 import "../concepts.css";
@@ -40,7 +40,10 @@ export default function SingleDoseTechnology() {
         <p className="eyebrow">YOUR FORMULA / OUR DEVELOPMENT PROCESS</p>
         <h2 id="technology-compatibility-heading">Formula compatibility.</h2>
         <p className="technology-section-intro">{technologyCompatibilityCopy.introduction}</p>
-        <div className="application-grid">{product.applications.map((application) => <article key={application.name}><h3>{application.name}</h3><p>{application.description}</p></article>)}</div>
+        <div className="application-grid formula-application-grid">{product.applications.map((application) => {
+          const media = technologyCompatibilityMedia[application.name as keyof typeof technologyCompatibilityMedia];
+          return <article key={application.name}><figure className="formula-application-media"><img src={media.src} alt={media.alt} loading="lazy" decoding="async" /></figure><div className="formula-application-copy"><h3>{application.name}</h3><p>{application.description}</p></div></article>;
+        })}</div>
         <p className="fine-print">{technologyCompatibilityCopy.note}</p>
         <a className="text-link" href="/single-dose-technology">Product Innovations <ArrowUpRight size="1.125rem" /></a>
       </section>
