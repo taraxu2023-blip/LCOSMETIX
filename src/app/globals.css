@@ -419,6 +419,22 @@ h2 {
   font-size: 0.6875rem;
   letter-spacing: 0.08em;
 }
+.color-specs {
+  position: absolute;
+  top: 3.375rem;
+  left: 1.6875rem;
+  display: grid;
+  gap: 0.35rem;
+  z-index: 2;
+  padding-right: 0.35rem;
+  background: #f7f7f5;
+  color: var(--muted);
+  font-size: 0.6875rem;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.color-specs span { display: block; }
 .color-feature > img {
   height: 22.1875rem;
   width: auto;

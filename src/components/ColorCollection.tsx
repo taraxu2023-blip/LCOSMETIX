@@ -12,6 +12,10 @@ export default function ColorCollection({ product, headingLevel = 3 }: { product
     <div className="color-collection">
       <div className="color-feature">
         <span className="product-name">{product.brand}</span>
+        <div className="color-specs" aria-label="Container specifications">
+          <span>Capacity: 1–1.5 g</span>
+          <span>Diameter: 15 mm</span>
+        </div>
         <img
           src={color.src}
           alt={`${color.label} ${product.brand} cosmetic container concept`}
