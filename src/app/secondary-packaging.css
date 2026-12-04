@@ -4,11 +4,14 @@
 .packaging-heading h2 span { color: var(--muted); }
 .packaging-heading > p { max-width: 34rem; margin: 0; color: var(--muted); font-size: 1.125rem; line-height: 1.8; }
 .packaging-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.5rem 3rem; }
-.packaging-card { display: flex; min-width: 0; flex-direction: column; }
+.packaging-card { min-width: 0; }
+.packaging-card--routine-tray { grid-column: 2; grid-row: 2 / span 2; }
+.packaging-card:first-child { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 3rem; grid-column: 1 / -1; padding-bottom: 3.5rem; border-bottom: 1px solid var(--line); }
 .packaging-image { position: relative; aspect-ratio: 4 / 3; margin: 0 0 1.75rem; background: #f7f7f5; overflow: hidden; }
 .packaging-image img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: inherit; object-fit: contain; }
 .packaging-image--hanging-strip { padding: 1.5rem; }
 .packaging-image--display-jar { background: #faf8f2; }
+.packaging-card:first-child .packaging-image { margin: 0; }
 .packaging-copy { min-width: 0; }
 .packaging-index { margin: 0 0 1rem; color: var(--muted); font-size: .875rem; letter-spacing: .12em; }
 .packaging-copy h3 { margin: 0; font-size: 2.375rem; font-weight: 400; letter-spacing: -.045em; line-height: 1.15; }
@@ -33,6 +36,7 @@
   .packaging-heading { gap: 2rem; }
   .packaging-heading h2 { font-size: 3rem; }
   .packaging-grid { gap: 3rem 2rem; }
+  .packaging-card:first-child { gap: 2rem; }
   .packaging-copy h3 { font-size: 2rem; }
 }
 @media (max-width: 760px) {
@@ -41,6 +45,9 @@
   .packaging-heading h2 { font-size: 2.75rem; }
   .packaging-heading > p { font-size: 1rem; }
   .packaging-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .packaging-card--routine-tray { grid-column: auto; grid-row: auto; }
+  .packaging-card:first-child { display: block; padding-bottom: 2.5rem; }
+  .packaging-card:first-child .packaging-image { margin-bottom: 1.75rem; }
   .packaging-image--hanging-strip { padding: .75rem; }
   .packaging-project { display: block; margin-top: 2.5rem; }
   .packaging-project .text-link { margin-top: 1.5rem; }
